@@ -1,0 +1,11 @@
+Person,SleepinessLevel,CaffeineLimit,FavDrink,DrinksHad
+Ariel,1,2,GreenTea,0
+Bianca,5,3,Cappuccino,0
+Cordelia,2,4,Macchiato,0
+Desdemona,4,6,BlackTea,0
+Emilia,3,3,BlackCoffee,0
+Francisca,0,2,OrangeJuice,0
+Gertrude,4,1,Cappuccino,0
+Hermia,2,6,HotChocolate,0
+Imogen,2,3,Macchiato,0
+Juliet,5,4,RedBull,0
